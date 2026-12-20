@@ -20,7 +20,7 @@ Then go to http://localhost:8417. You need to be online, since the images load f
 
 ## How it works
 
-There are 1,873 images in here right now. Most come from Wikipedia's featured articles, which are the ones its editors consider the best on the site. The other 596 come from articles about colorful things, like orchids, reef fish, and neon signs.
+There are 1,875 images in here right now. Most come from Wikipedia's featured articles, which are the ones its editors consider the best on the site. The other 598 come from articles about colorful things, like orchids, reef fish, and neon signs.
 
 I went through every pixel of every image ahead of time and wrote down which colors are in it. That came out to about 6.4 million colors, or 38% of all the colors a screen can show. When you pick a color, the site looks it up in that list and picks randomly from the images that have it.
 
@@ -44,7 +44,7 @@ python3 tools/build_index.py --add 500
 
 This grabs 500 random featured articles, downloads their main images, and rebuilds the list of colors. It takes a little under an hour because Wikimedia limits how fast you can download.
 
-**Heads up:** the images I downloaded are too big to keep in this repo. If you run this on a fresh copy, it starts a new collection and replaces my 1,873 images with yours.
+**Heads up:** the images I downloaded are too big to keep in this repo. If you run this on a fresh copy, it starts a new collection and replaces my 1,875 images with yours.
 
 Some images have color settings baked in that make a browser show them slightly differently than Python does. Python gets about 98% of the colors right by itself. If you want all of them, have Chrome read the colors and then rebuild:
 
